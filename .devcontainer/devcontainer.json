@@ -1,0 +1,24 @@
+{
+  "name": "Workshop Environment",
+  
+  // A lightweight Ubuntu Linux container perfect for basic web development
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "editor.formatOnSave": true
+      },
+      "extensions": [
+        // Live Server: Allows students to run the HTML file with one click
+        "ritwickdey.liveserver",
+        // Prettier: Formats their code automatically
+        "esbenp.prettier-vscode",
+        // Git Graph: A great visual tool for teaching Git branches
+        "mhutchie.git-graph"
+      ]
+    }
+  },
+
+  "remoteUser": "vscode"
+}
